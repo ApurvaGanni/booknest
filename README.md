@@ -32,6 +32,28 @@ Before you begin, ensure you have installed:
 - npm (v6 or later) or Yarn
 - MongoDB (or MongoDB Atlas account)
 
+- 🚀 Running the Application
+Start the backend server
+bash
+cd backend
+npm run dev
+Start the frontend development server
+bash
+cd frontend
+npm start
+The application will be available at http://localhost:3000
+🤝 Contributing
+Contributions are welcome! Please open an issue first to discuss what you would like to change.
+
+📄 License
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+📧 Contact
+Apurva Ganni - apurvaganni@example.com
+
+Project Link: https://github.com/ApurvaGanni/booknest EOL
+- 
+
 ## 📦 Installation
 
 1. **Clone the repository**
